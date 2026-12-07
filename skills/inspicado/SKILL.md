@@ -1,6 +1,6 @@
 ---
 name: inspicado
-description: Use the Inspicado MCP to research real app screens, user flows, website pages and creator ads, then turn inspected references into interface changes or creative briefs. Apply when the user requests Inspicado research or wants reference-based product design, flow comparisons, website inspiration or UGC analysis. Preserve the project's existing framework and design system.
+description: Use the Inspicado MCP to research real app screens, user flows, website pages and creator ads, then turn inspected references into interface changes or creative briefs. Apply when the user requests Inspicado research or wants reference-based product design, flow comparisons, reference-based UI critique, website inspiration or UGC analysis. Preserve the project's existing framework and design system.
 ---
 
 # Inspicado
@@ -43,19 +43,28 @@ continuation rules. Live `tools/list` schemas take precedence over these notes.
    navigation, feedback and state handling. Stop when the evidence supports the decision.
    Small refinements do not require a large research exercise or a catalog download.
 
+When results are empty or irrelevant, use [search-playbook.md](references/search-playbook.md)
+for task translation, controlled query relaxation and reference selection. Do not silently
+relax an essential platform/brand constraint or confuse a tool error with no matches.
+
 Use the relevant workflow, without loading every reference:
 
 - New interface or improvement: [interface-workflows.md](references/interface-workflows.md).
 - Ordered journeys or component patterns: [interface-workflows.md](references/interface-workflows.md#flows-and-components).
 - Websites, complete pages and sections: [interface-workflows.md](references/interface-workflows.md#websites).
 - Creator ads, hooks and scripts: [ugc-workflow.md](references/ugc-workflow.md).
+- Visual direction, responsive behavior, motion or interface copy: [visual-direction.md](references/visual-direction.md).
+- A scoped UI critique or review before fixing: [review.md](references/review.md).
+- A reusable comparison or implementation brief: [research-handoff.md](references/research-handoff.md).
 
 ## Turn references into the user's product
 
 Translate the observed structure into the user's design system: reuse their typography,
 color roles, spacing, shared components, icons and motion conventions. Inspicado's own
-branding is not a template for every product. Preserve the existing framework; do not
-introduce a new stack, component library or state manager just because a reference uses it.
+branding is not a template for every product. For a new design, state a compact, task-specific
+direction before coding. For an existing product, derive it from its current system and the
+requested change. Preserve the existing framework; do not introduce a new stack, component
+library or state manager just because a reference uses it.
 
 For implementation, make the change in the requested workspace and verify the actual
 rendered result at the sizes and states affected. Use the existing browser, simulator or
@@ -81,6 +90,9 @@ or gesture behavior. Report what was checked and what remains unverified. Use
   and limit with a cursor. Restart once if it expires; do not silently mix catalog versions.
   On rate/capacity errors, honor retry metadata and make at most one delayed retry before
   narrowing the query or reporting the blocker. Invalid arguments require schema correction.
+
+For a critique, rank observed issues by user impact and distinguish evidence from taste.
+For a creative brief, include a testable hypothesis without inventing performance claims.
 
 Finish with the requested result, the key evidence links, and the practical validation
 limits. Never describe a proposed change as implemented, pushed or live without verifying

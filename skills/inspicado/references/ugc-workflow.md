@@ -48,3 +48,25 @@ conversion rates, demographics, retention curves or engagement fields that are a
 Public MCP tools cannot save private briefs or collections. If the user wants a durable
 artifact, create it in their authorized workspace or use an explicitly connected destination;
 do not pretend that a public read tool saved it to an account.
+
+## Build variants that can teach something
+
+For a creative request, connect each variant to one hypothesis: a different opening,
+evidence order, demonstration or call to action. Keep the offer and other variables
+stable when suggesting a comparison. If the user wants an exploratory concept set,
+label it as exploration rather than a controlled experiment.
+
+A useful variant includes the audience assumption, original opening, shot/action sequence,
+on-screen copy, spoken copy where needed, product evidence and closing action. Explain
+which observed mechanism inspired it and what remains unverified. Do not impose a fixed
+length or scene count when the brief sets a channel or duration constraint.
+
+Recommend a success signal aligned with the objective (for example, qualified visits or
+completed trials), separating it from diagnostic signals such as opening retention. Ask
+for budget or baseline only when needed to size an experiment; the catalog cannot provide
+the user's campaign data, a reliable sample size or a guaranteed winning creative.
+
+Compare within a relevant recorded cohort when discussing relative popularity. Missing
+capture dates or uneven distribution limit the conclusion. Avoid calling a video a winning
+ad merely because it has many views. Do not publish, buy placements or contact creators
+as a side effect of producing the brief.
