@@ -39,6 +39,15 @@ The skill chooses the relevant content type, discovers valid filters, inspects s
 references and keeps source links. For implementation requests, it carries those decisions
 into the code and checks the result. Research-only requests stay research.
 
+## Workflows
+
+- Find useful references with task-specific queries and controlled recovery from poor matches
+- Develop a visual direction that respects the existing product and component APIs
+- Compare complete flows, editions, page compositions and focused UI patterns
+- Review responsive layout, interaction states, motion, accessibility and interface copy
+- Draft original UGC concepts with explicit evidence limits and test hypotheses
+- Export a local research brief with durable IDs, source links and implementation checks
+
 ## What's inside
 
 | File | Purpose |
@@ -48,6 +57,10 @@ into the code and checks the result. Research-only requests stay research.
 | [Interface workflows](skills/inspicado/references/interface-workflows.md) | Apps, journeys, components and websites |
 | [UGC workflow](skills/inspicado/references/ugc-workflow.md) | Hooks, scripts, video evidence and creative briefs |
 | [Delivery](skills/inspicado/references/delivery.md) | Implementation and proportional verification |
+| [Search playbook](skills/inspicado/references/search-playbook.md) | Query planning, recovery and contrasting references |
+| [Visual direction](skills/inspicado/references/visual-direction.md) | Composition, responsive behavior, motion and copy |
+| [Review](skills/inspicado/references/review.md) | Findings grounded in task impact and inspected evidence |
+| [Research handoff](skills/inspicado/references/research-handoff.md) | Portable briefs and optional local Markdown formatter |
 | [Examples](skills/inspicado/references/examples.json) | Arguments checked against the live MCP schemas |
 
 The public MCP is read-only. Available features are discovered at runtime; the skill
@@ -67,9 +80,13 @@ npm run test:live  # Live schema validation and bounded read-only research check
 ```
 
 The live check uses the public MCP, does not need account secrets, and makes a small
-number of calls. It verifies transport, schema compatibility and selected app, flow,
-website and video detail paths; it does not claim to visually review the media.
-[Behavior scenarios](tests/scenarios.md) cover the decisions that schema checks cannot.
+number of calls. It verifies transport, schema compatibility, filter discovery, comparison,
+pagination, image delivery/fallback and selected app, flow, website and video detail paths.
+It does not claim to visually review the media.
+[Behavior evaluations](tests/evals.json) cover decisions that schema checks cannot. See the
+[evaluation procedure](tests/scenarios.md) before claiming an improvement over a baseline.
+The [research notes](docs/skill-research.md) explain the external skills inspected and the
+specific ideas selected for this version.
 
 This repository contains the skill and its checks, not the application, catalog or source
 media. See [LICENSE](LICENSE) for the skill's license; reference content retains its own rights.

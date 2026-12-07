@@ -44,3 +44,13 @@ test('examples cover discovery, detail and continuation with replaceable IDs', a
     assert((example.arguments.limit ?? 8) <= 8, 'Keep default research examples small');
   }
 });
+
+test('behavior cases have unique identities and reviewable outcomes', async () => {
+  const { skill_name, evals } = JSON.parse(await readFile(resolve(root, 'tests/evals.json')));
+  assert.equal(skill_name, 'inspicado');
+  assert.equal(new Set(evals.map(value => value.id)).size, evals.length);
+  for (const value of evals) {
+    assert(value.prompt && value.preconditions && value.expected_output);
+    assert(value.assertions.length > 0 && value.assertions.every(item => typeof item === 'string' && item.trim()));
+  }
+});
