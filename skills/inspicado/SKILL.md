@@ -17,6 +17,11 @@ Use the connected server's tool discovery; tool prefixes vary between clients. I
 unavailable, use [connection.md](references/connection.md). Do not claim catalog access
 or silently change the user's MCP configuration. Continue useful local work if possible.
 
+If Inspicado returns `verification_required`, pause tool calls and give the user
+[the browser check](https://inspicado.com/verify). They should use the same account
+they connected to MCP. Keep the original request and retry once after they confirm.
+Never request a verification token or complete the check on the user's behalf.
+
 Call `get_capabilities` once for the current research session. Its response determines
 available search modes and data coverage. The current service is a public, read-only
 catalog. Semantic retrieval, image similarity and private collection writes must not be
