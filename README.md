@@ -70,6 +70,25 @@ and video views do not establish conversion performance.
 
 ## Development
 
+### Official public commits
+
+Maintainers publishing on behalf of Inspicado must use
+`Inspicado <commits@inspicado.invalid>` for both author and committer.
+Set the identity locally in this checkout and avoid personal signing keys.
+Before every push, verify the publishing account and inspect outgoing commits
+for personal names, emails, signatures and trailers. Keep outside contributors’
+own attribution intact.
+
+```sh
+git config --local user.name Inspicado
+git config --local user.email commits@inspicado.invalid
+git config --local commit.gpgsign false
+git fetch origin main
+git log --show-signature --format='%h %an <%ae> | %cn <%ce>%n%B' FETCH_HEAD..HEAD
+```
+
+### Checks
+
 Node.js 22 or newer is required for repository checks. Using the skill itself does not
 require Node.js or this repository's development dependencies.
 
